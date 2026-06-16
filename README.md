@@ -22,7 +22,7 @@ The Smart Waste Collection System is an IoT-based solution designed to improve w
 - HTML
 - CSS
 - JavaScript
-- Bootstrap
+- React
 
 ### Backend
 - Java
